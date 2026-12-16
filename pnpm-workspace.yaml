@@ -2,6 +2,7 @@ packages:
   - '.'
 
 allowBuilds:
+  bcrypt: false
   '@parcel/watcher': true
   dprint: true
   esbuild: true
@@ -10,3 +11,6 @@ allowBuilds:
   core-js: false
 patchedDependencies:
   bpmn-server@2.2.8: patches/bpmn-server@2.2.8.patch
+
+publicHoistPattern:
+  - '*eslint*'
