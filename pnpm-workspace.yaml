@@ -1,9 +1,16 @@
 packages:
   - '.'
 
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - dprint
-  - esbuild
-  - svelte-preprocess
+allowBuilds:
+  bcrypt: false
+  '@parcel/watcher': true
+  dprint: true
+  esbuild: true
+  svelte-preprocess: true
+  unrs-resolver: true
+  core-js: false
+patchedDependencies:
+  bpmn-server@2.2.8: patches/bpmn-server@2.2.8.patch
 
+publicHoistPattern:
+  - '*eslint*'
